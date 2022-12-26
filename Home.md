@@ -1,0 +1,1 @@
+LocalCaster is a live streaming server with DVB ingest features. The server can be published to localVerse but you can use custom servers for that.
