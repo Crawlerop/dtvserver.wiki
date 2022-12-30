@@ -10,4 +10,4 @@ Some countries required those broadcasters to give specific amount of airtime fo
 # Coverage
 in Indonesia, localVerse only hosts the channels from Jabodetabek by default. If supported, those feeds can be watched if you're living in Jabodetabek, or by selecting "National Feed" option if you're outside Jabodetabek. for those who live outside Jabodetabek, each person hosts the server necessary for streaming a regional channel from private broadcasters.  
 
-Some localVerse servers can be geo-restricted, which can be done by setting "dtv_geoblock" option to true in config.json
+Some localVerse servers can be geo-restricted, which can be done by setting "dtv_geoblock" option (default: false) to true in config.json
