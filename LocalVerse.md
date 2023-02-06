@@ -11,3 +11,7 @@ Some countries required those broadcasters to give specific amount of airtime fo
 in Indonesia, localVerse only hosts the channels from Jabodetabek by default. If supported, those feeds can be watched if you're living in Jabodetabek, or by selecting "National Feed" option if you're outside Jabodetabek. for those who live outside Jabodetabek, each person hosts the server necessary for streaming a regional channel from private broadcasters.  
 
 Some localVerse servers can be geo-restricted, which can be done by setting "dtv_geoblock" option (default: false) to true in config.json
+
+# Local channels streaming sites before localVerse
+Aereo: Streaming service to watch local channels, while it has a free version, this version has crippled functionality compared to the paid version.
+loCast: Streaming service to watch local channels, however, loCast is not as free as you might think of, while you could watch local channels without paying anything, at 15 minutes, the donation interruption sends you back to the TV Guide, therefore, the free version of loCast is more like a crippleware website rather than a freeware website.
